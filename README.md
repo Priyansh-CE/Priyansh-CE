@@ -1,16 +1,25 @@
-## Hi there 👋
+# 👋 Hi, I'm Priyansh Patel
 
-<!--
-**Priyansh-CE/Priyansh-CE** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Computer Science Student
+🚀 Passionate about Web Development & Problem Solving
+📊 Currently building real-world projects
 
-Here are some ideas to get you started:
+## 🔥 Featured Project
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* 💰 Smart Expense Tracker (Full Stack)
+
+## 🛠 Skills
+
+* Java
+* C Programming
+* HTML, CSS, JavaScript
+* Data Structures & Algorithms
+
+## 📈 Goals
+
+* Become Full Stack Developer
+* Build scalable real-world apps
+
+## 🌐 Connect with me
+
+[LinkedIn](https://www.linkedin.com/in/patel-priyansh-014a22358)
